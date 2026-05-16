@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Proyecto Atlas (ilustrativo) · InsighFlow Solutions</title>
+  <meta name="description" content="Caso ilustrativo: consolidación de pedidos multicanal y panel operativo unificado para un retail B2B." />
+  <link rel="canonical" href="/es/portafolio/atlas.html" />
+  <link rel="alternate" hreflang="es" href="/es/portafolio/atlas.html" />
+  <link rel="alternate" hreflang="en" href="/en/portfolio/atlas.html" />
+  <link rel="icon" type="image/svg+xml" href="/brand/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a class="brand-link" href="/es/" aria-label="InsighFlow Solutions"><img src="/brand/logo-horizontal.svg" alt="InsighFlow Solutions" width="180" height="44" /></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menú</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Principal">
+        <ul>
+          <li><a href="/es/#servicios">Servicios</a></li>
+          <li><a href="/es/#enfoque">Enfoque</a></li>
+          <li><a href="/es/#portafolio">Portafolio</a></li>
+          <li><a href="/es/#contacto">Contacto</a></li>
+        </ul>
+        <div class="lang-switch"><a href="/es/portafolio/atlas.html" aria-current="true" hreflang="es" data-lang="es">ES</a><a href="/en/portfolio/atlas.html" hreflang="en" data-lang="en">EN</a></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <p style="margin: 0 0 var(--sp-4);"><a href="/es/#portafolio">← Volver al portafolio</a></p>
+      <p class="disclaimer"><strong>Caso ilustrativo:</strong> nombres y métricas son demostrativos, no representan a un cliente real. Se sustituirán por proyectos reales con autorización.</p>
+
+      <span class="eyebrow">Retail B2B · Caso ilustrativo</span>
+      <h1>Proyecto Atlas — Consolidación de pedidos multicanal</h1>
+
+      <div class="grid grid--2" style="margin-top: var(--sp-6); align-items: start;">
+        <div class="article">
+          <h2>Contexto</h2>
+          <p>Cliente anónimo del sector retail B2B con ventas por tres canales (portal propio, marketplace y comerciales en campo). Cada canal volcaba pedidos en una hoja distinta y el equipo de operaciones los unificaba a mano cada mañana.</p>
+
+          <h2>Restricción</h2>
+          <ul>
+            <li>No se podía sustituir el ERP existente en el corto plazo.</li>
+            <li>Los comerciales seguirían usando un formulario móvil ligero.</li>
+            <li>Presupuesto acotado a un primer incremento de 6 semanas.</li>
+          </ul>
+
+          <h2>Solución</h2>
+          <ul>
+            <li>Definición de un modelo común de pedido (campos, estados, identificadores).</li>
+            <li>Conectores hacia las tres fuentes con reintentos, idempotencia y dead-letter queue.</li>
+            <li>Panel operativo con vista unificada, filtros por canal/estado y alertas de pedidos atascados.</li>
+            <li>Diccionario de datos versionado y documentado.</li>
+          </ul>
+
+          <h2>Stack</h2>
+          <p>Python + colas gestionadas, base relacional, frontend ligero con framework estándar, integraciones REST/CSV con las fuentes existentes.</p>
+
+          <h2>Resultados (ilustrativos / estimación de referencia)</h2>
+          <ul>
+            <li>≈ 90% menos tiempo manual en la consolidación diaria.</li>
+            <li>Detección automática de pedidos atascados con alerta en &lt;10 min.</li>
+            <li>Reducción de duplicados a niveles residuales (&lt;0.5%) tras la limpieza inicial.</li>
+          </ul>
+        </div>
+
+        <aside class="card" style="position: sticky; top: calc(var(--header-h) + 16px);">
+          <h3>¿Tu caso es parecido?</h3>
+          <p>Si tienes datos repartidos en hojas y herramientas, este patrón suele aplicar. Una sesión inicial basta para evaluarlo.</p>
+          <a class="btn btn--primary" href="/es/#contacto">Agenda un diagnóstico</a>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> InsighFlow Solutions.</span>
+        <span><a href="/es/legal/privacidad.html">Privacidad</a> · <a href="/es/legal/cookies.html">Cookies</a> · <a href="/es/legal/aviso-legal.html">Aviso legal</a></span>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

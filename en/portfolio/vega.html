@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Project Vega (illustrative) · InsighFlow Solutions</title>
+  <meta name="description" content="Illustrative case: internal dashboard and carrier integrations for a logistics operation." />
+  <link rel="canonical" href="/en/portfolio/vega.html" />
+  <link rel="alternate" hreflang="es" href="/es/portafolio/vega.html" />
+  <link rel="alternate" hreflang="en" href="/en/portfolio/vega.html" />
+  <link rel="icon" type="image/svg+xml" href="/brand/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a class="brand-link" href="/en/"><img src="/brand/logo-horizontal.svg" alt="InsighFlow Solutions" width="180" height="44" /></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="/en/#services">Services</a></li>
+          <li><a href="/en/#approach">Approach</a></li>
+          <li><a href="/en/#portfolio">Portfolio</a></li>
+          <li><a href="/en/#contact">Contact</a></li>
+        </ul>
+        <div class="lang-switch"><a href="/es/portafolio/vega.html" hreflang="es">ES</a><a href="/en/portfolio/vega.html" aria-current="true" hreflang="en">EN</a></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <p style="margin: 0 0 var(--sp-4);"><a href="/en/#portfolio">← Back to portfolio</a></p>
+      <p class="disclaimer"><strong>Illustrative case:</strong> names and metrics are demonstrative and do not represent a real client. Will be replaced with authorized projects.</p>
+
+      <span class="eyebrow">Logistics · Illustrative case</span>
+      <h1>Project Vega — Internal dashboard and carrier integrations</h1>
+
+      <div class="grid grid--2" style="margin-top: var(--sp-6); align-items: start;">
+        <div class="article">
+          <h2>Context</h2>
+          <p>Anonymous logistics client dispatching shipments with four different carriers. Each one had its own portal, events, and status terminology.</p>
+
+          <h2>Constraints</h2>
+          <ul>
+            <li>The client couldn't impose changes on carriers.</li>
+            <li>The customer service team needed to answer queries in under a minute.</li>
+            <li>Seasonal peak with +300% volume; the system had to handle it.</li>
+          </ul>
+
+          <h2>Solution</h2>
+          <ul>
+            <li>Normalization of shipment statuses to a common model (picked up, in transit, out for delivery, delivered, incident).</li>
+            <li>Connectors to each carrier (API or careful scraping) with retries and backoff.</li>
+            <li>Internal dashboard with search by recipient, reference, or tracking; priority incident view.</li>
+            <li>Alerts for shipments with no movement after X hours by service type.</li>
+          </ul>
+
+          <h2>Stack</h2>
+          <p>Node services + queues, relational database, frontend in a standard framework, basic observability (structured logs + metrics).</p>
+
+          <h2>Results (illustrative / reference estimates)</h2>
+          <ul>
+            <li>Average response time on queries reduced by ~60%.</li>
+            <li>Proactive incident detection before customer complaints.</li>
+            <li>Stable operation through the seasonal peak with no overnight intervention.</li>
+          </ul>
+        </div>
+
+        <aside class="card" style="position: sticky; top: calc(var(--header-h) + 16px);">
+          <h3>Working with multiple providers?</h3>
+          <p>Normalizing before integrating is usually cheaper than rebuilding when the next provider changes.</p>
+          <a class="btn btn--primary" href="/en/#contact">Book a diagnostic</a>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> InsighFlow Solutions.</span>
+        <span><a href="/en/legal/privacy.html">Privacy</a> · <a href="/en/legal/cookies.html">Cookies</a> · <a href="/en/legal/notice.html">Legal notice</a></span>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

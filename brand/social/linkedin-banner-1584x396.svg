@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1584 396" width="1584" height="396" role="img" aria-label="InsighFlow Solutions — banner LinkedIn">
+  <title>InsighFlow Solutions LinkedIn banner</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1320"/>
+      <stop offset="60%" stop-color="#0E5E6F"/>
+      <stop offset="100%" stop-color="#128293"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FBFBF7" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#FBFBF7" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#F0A04B" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <!-- Fondo -->
+  <rect width="1584" height="396" fill="url(#bg)"/>
+  <!-- Curvas decorativas de fondo -->
+  <g opacity="0.08" stroke="#FBFBF7" stroke-width="1.5" fill="none">
+    <path d="M0 350 C 300 350, 400 180, 600 180 C 800 180, 900 300, 1100 300 C 1300 300, 1400 150, 1584 150"/>
+    <path d="M0 380 C 300 380, 400 210, 600 210 C 800 210, 900 330, 1100 330 C 1300 330, 1400 180, 1584 180"/>
+    <path d="M0 320 C 300 320, 400 150, 600 150 C 800 150, 900 270, 1100 270 C 1300 270, 1400 120, 1584 120"/>
+  </g>
+  <!-- Curva principal de flujo -->
+  <path d="M200 310 C 380 310, 440 130, 600 130 C 760 130, 820 280, 1000 230 C 1150 190, 1250 90, 1420 90"
+        fill="none" stroke="url(#flow)" stroke-width="5" stroke-linecap="round"/>
+  <!-- Nodos -->
+  <circle cx="200"  cy="310" r="10" fill="#FBFBF7" opacity="0.5"/>
+  <circle cx="600"  cy="130" r="12" fill="#FBFBF7" opacity="0.6"/>
+  <circle cx="1000" cy="230" r="12" fill="#FBFBF7" opacity="0.6"/>
+  <circle cx="1420" cy="90"  r="18" fill="#F0A04B"/>
+  <!-- Logotipo + tagline -->
+  <g font-family="'Space Grotesk','Inter',system-ui,sans-serif" fill="#FBFBF7">
+    <text x="80" y="200" font-size="86" font-weight="700" letter-spacing="-1.5">InsighFlow</text>
+    <text x="80" y="240" font-size="22" font-weight="500" fill="#A8C8CF" letter-spacing="3.5">SOLUTIONS</text>
+    <text x="80" y="310" font-size="24" font-weight="400" fill="#D6EEF1">Datos ordenados · Procesos automatizados · Métricas que importan</text>
+  </g>
+</svg>

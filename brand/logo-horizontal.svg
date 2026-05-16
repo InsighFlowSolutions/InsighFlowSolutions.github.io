@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" role="img" aria-label="InsighFlow Solutions">
+  <title>InsighFlow Solutions horizontal logo</title>
+  <defs>
+    <linearGradient id="ifh-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E5E6F"/>
+      <stop offset="100%" stop-color="#128293"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(8,12)">
+    <rect x="0" y="0" width="64" height="64" rx="14" fill="url(#ifh-grad)"/>
+    <path d="M12 46 C 20 46, 22 24, 32 24 C 42 24, 44 46, 52 46"
+          fill="none" stroke="#FBFBF7" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="32" cy="24" r="3.6" fill="#F0A04B"/>
+    <circle cx="12" cy="46" r="2.2" fill="#FBFBF7"/>
+    <circle cx="52" cy="46" r="2.2" fill="#FBFBF7"/>
+  </g>
+  <g font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" fill="#0B1320">
+    <text x="88" y="50" font-size="30" font-weight="700" letter-spacing="-0.5">InsighFlow</text>
+    <text x="88" y="70" font-size="13" font-weight="500" fill="#475569" letter-spacing="2.4">SOLUTIONS</text>
+  </g>
+</svg>

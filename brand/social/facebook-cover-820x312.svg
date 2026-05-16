@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 312" width="820" height="312" role="img" aria-label="InsighFlow Solutions — portada Facebook">
+  <title>InsighFlow Solutions Facebook cover</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1320"/>
+      <stop offset="100%" stop-color="#0E5E6F"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#128293" stop-opacity="0.2"/>
+      <stop offset="60%" stop-color="#FBFBF7" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#F0A04B"/>
+    </linearGradient>
+  </defs>
+  <rect width="820" height="312" fill="url(#bg)"/>
+  <!-- Curvas decorativas -->
+  <g opacity="0.07" stroke="#FBFBF7" stroke-width="1.2" fill="none">
+    <path d="M0 260 C 200 260, 260 120, 400 120 C 540 120, 600 240, 820 200"/>
+    <path d="M0 290 C 200 290, 260 150, 400 150 C 540 150, 600 270, 820 230"/>
+  </g>
+  <!-- Curva principal -->
+  <path d="M80 240 C 200 240, 250 100, 380 100 C 510 100, 560 210, 680 170 C 760 145, 790 80, 780 70"
+        fill="none" stroke="url(#flow)" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Nodos -->
+  <circle cx="80"  cy="240" r="7"  fill="#FBFBF7" opacity="0.4"/>
+  <circle cx="380" cy="100" r="9"  fill="#FBFBF7" opacity="0.6"/>
+  <circle cx="680" cy="170" r="9"  fill="#FBFBF7" opacity="0.6"/>
+  <circle cx="778" cy="70"  r="14" fill="#F0A04B"/>
+  <!-- Texto -->
+  <g font-family="'Space Grotesk','Inter',system-ui,sans-serif" fill="#FBFBF7">
+    <text x="60" y="152" font-size="58" font-weight="700" letter-spacing="-1">InsighFlow</text>
+    <text x="60" y="182" font-size="15" font-weight="500" fill="#A8C8CF" letter-spacing="3.5">SOLUTIONS</text>
+    <text x="60" y="240" font-size="20" font-weight="400" fill="#D6EEF1">Datos · Automatización · Métricas · A medida</text>
+  </g>
+</svg>

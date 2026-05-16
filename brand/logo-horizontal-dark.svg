@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" role="img" aria-label="InsighFlow Solutions (dark surfaces)">
+  <title>InsighFlow Solutions horizontal logo (dark)</title>
+  <g transform="translate(8,12)">
+    <rect x="0" y="0" width="64" height="64" rx="14" fill="#FBFBF7"/>
+    <path d="M12 46 C 20 46, 22 24, 32 24 C 42 24, 44 46, 52 46"
+          fill="none" stroke="#0E5E6F" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="32" cy="24" r="3.6" fill="#F0A04B"/>
+    <circle cx="12" cy="46" r="2.2" fill="#0E5E6F"/>
+    <circle cx="52" cy="46" r="2.2" fill="#0E5E6F"/>
+  </g>
+  <g font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" fill="#FBFBF7">
+    <text x="88" y="50" font-size="30" font-weight="700" letter-spacing="-0.5">InsighFlow</text>
+    <text x="88" y="70" font-size="13" font-weight="500" fill="#A8B3C0" letter-spacing="2.4">SOLUTIONS</text>
+  </g>
+</svg>

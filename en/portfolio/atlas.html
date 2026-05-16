@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Project Atlas (illustrative) · InsighFlow Solutions</title>
+  <meta name="description" content="Illustrative case: multi-channel order consolidation and unified operations dashboard for a B2B retailer." />
+  <link rel="canonical" href="/en/portfolio/atlas.html" />
+  <link rel="alternate" hreflang="es" href="/es/portafolio/atlas.html" />
+  <link rel="alternate" hreflang="en" href="/en/portfolio/atlas.html" />
+  <link rel="icon" type="image/svg+xml" href="/brand/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a class="brand-link" href="/en/"><img src="/brand/logo-horizontal.svg" alt="InsighFlow Solutions" width="180" height="44" /></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="/en/#services">Services</a></li>
+          <li><a href="/en/#approach">Approach</a></li>
+          <li><a href="/en/#portfolio">Portfolio</a></li>
+          <li><a href="/en/#contact">Contact</a></li>
+        </ul>
+        <div class="lang-switch"><a href="/es/portafolio/atlas.html" hreflang="es">ES</a><a href="/en/portfolio/atlas.html" aria-current="true" hreflang="en">EN</a></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <p style="margin: 0 0 var(--sp-4);"><a href="/en/#portfolio">← Back to portfolio</a></p>
+      <p class="disclaimer"><strong>Illustrative case:</strong> names and metrics are demonstrative and do not represent a real client. Will be replaced with authorized projects.</p>
+
+      <span class="eyebrow">Retail B2B · Illustrative case</span>
+      <h1>Project Atlas — Multi-channel order consolidation</h1>
+
+      <div class="grid grid--2" style="margin-top: var(--sp-6); align-items: start;">
+        <div class="article">
+          <h2>Context</h2>
+          <p>Anonymous B2B retail client selling through three channels (own portal, marketplace, field sales). Each channel pushed orders into a separate sheet and operations stitched them together by hand every morning.</p>
+
+          <h2>Constraints</h2>
+          <ul>
+            <li>The existing ERP could not be replaced in the short term.</li>
+            <li>Field sales would keep using a lightweight mobile form.</li>
+            <li>Budget capped at a first 6-week increment.</li>
+          </ul>
+
+          <h2>Solution</h2>
+          <ul>
+            <li>Common order model (fields, statuses, identifiers).</li>
+            <li>Connectors to all three sources with retries, idempotency, and a dead-letter queue.</li>
+            <li>Ops dashboard with unified view, filters by channel/status, and stuck-order alerts.</li>
+            <li>Versioned, documented data dictionary.</li>
+          </ul>
+
+          <h2>Stack</h2>
+          <p>Python + managed queues, relational database, lightweight frontend in a standard framework, REST/CSV integrations with existing sources.</p>
+
+          <h2>Results (illustrative / reference estimates)</h2>
+          <ul>
+            <li>~90% less manual time in daily consolidation.</li>
+            <li>Automatic detection of stuck orders with alerts in &lt;10 min.</li>
+            <li>Duplicates reduced to residual levels (&lt;0.5%) after initial cleanup.</li>
+          </ul>
+        </div>
+
+        <aside class="card" style="position: sticky; top: calc(var(--header-h) + 16px);">
+          <h3>Sound familiar?</h3>
+          <p>If you have data scattered across sheets and tools, this pattern usually applies. One session is enough to assess it.</p>
+          <a class="btn btn--primary" href="/en/#contact">Book a diagnostic</a>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> InsighFlow Solutions.</span>
+        <span><a href="/en/legal/privacy.html">Privacy</a> · <a href="/en/legal/cookies.html">Cookies</a> · <a href="/en/legal/notice.html">Legal notice</a></span>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

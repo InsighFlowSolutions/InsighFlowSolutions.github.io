@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500" width="1500" height="500" role="img" aria-label="InsighFlow Solutions — banner Twitter/X">
+  <title>InsighFlow Solutions Twitter/X banner</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1320"/>
+      <stop offset="100%" stop-color="#0E5E6F"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#128293" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FBFBF7" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#F0A04B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="500" fill="url(#bg)"/>
+  <!-- Grid de fondo sutil -->
+  <g stroke="#FBFBF7" stroke-width="0.5" opacity="0.05">
+    <line x1="0" y1="125" x2="1500" y2="125"/>
+    <line x1="0" y1="250" x2="1500" y2="250"/>
+    <line x1="0" y1="375" x2="1500" y2="375"/>
+    <line x1="375"  y1="0" x2="375"  y2="500"/>
+    <line x1="750"  y1="0" x2="750"  y2="500"/>
+    <line x1="1125" y1="0" x2="1125" y2="500"/>
+  </g>
+  <!-- Curva de flujo -->
+  <path d="M100 400 C 280 400, 360 160, 550 160 C 740 160, 820 360, 1000 280 C 1160 210, 1280 80, 1420 80"
+        fill="none" stroke="url(#flow)" stroke-width="6" stroke-linecap="round"/>
+  <!-- Nodos -->
+  <circle cx="100"  cy="400" r="9"  fill="#FBFBF7" opacity="0.4"/>
+  <circle cx="550"  cy="160" r="12" fill="#FBFBF7" opacity="0.6"/>
+  <circle cx="1000" cy="280" r="12" fill="#FBFBF7" opacity="0.6"/>
+  <circle cx="1420" cy="80"  r="20" fill="#F0A04B"/>
+  <!-- Texto -->
+  <g font-family="'Space Grotesk','Inter',system-ui,sans-serif" fill="#FBFBF7">
+    <text x="80" y="230" font-size="96" font-weight="700" letter-spacing="-2">InsighFlow</text>
+    <text x="80" y="272" font-size="24" font-weight="500" fill="#A8C8CF" letter-spacing="4">SOLUTIONS</text>
+    <text x="80" y="360" font-size="30" font-weight="400" fill="#D6EEF1">Datos · Automatización · Métricas · A medida</text>
+  </g>
+</svg>

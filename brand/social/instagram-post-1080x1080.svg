@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="InsighFlow Solutions — post Instagram">
+  <title>InsighFlow Solutions Instagram post</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1320"/>
+      <stop offset="60%" stop-color="#0E5E6F"/>
+      <stop offset="100%" stop-color="#128293"/>
+    </linearGradient>
+    <linearGradient id="glow" cx="50%" cy="50%" r="50%" fx="50%" fy="50%" gradientUnits="userSpaceOnUse"
+        x1="540" y1="300" x2="540" y2="700">
+      <stop offset="0%" stop-color="#F0A04B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F0A04B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+  <!-- Glow central -->
+  <ellipse cx="540" cy="480" rx="420" ry="320" fill="url(#glow)"/>
+  <!-- Curvas decorativas sutiles -->
+  <g opacity="0.09" stroke="#FBFBF7" stroke-width="1.5" fill="none">
+    <path d="M0 900 C 270 900, 360 500, 540 500 C 720 500, 810 800, 1080 750"/>
+    <path d="M0 960 C 270 960, 360 560, 540 560 C 720 560, 810 860, 1080 810"/>
+    <path d="M0 840 C 270 840, 360 440, 540 440 C 720 440, 810 740, 1080 690"/>
+  </g>
+  <!-- Isotipo centrado grande -->
+  <!-- Curva de flujo principal -->
+  <path d="M270 660 C 360 660, 390 360, 540 360 C 690 360, 720 640, 810 640"
+        fill="none" stroke="#FBFBF7" stroke-width="20" stroke-linecap="round" opacity="0.9"/>
+  <!-- Nodo insight ámbar -->
+  <circle cx="540" cy="360" r="44" fill="#F0A04B"/>
+  <!-- Nodos extremos -->
+  <circle cx="270" cy="660" r="20" fill="#FBFBF7" opacity="0.6"/>
+  <circle cx="810" cy="640" r="20" fill="#FBFBF7" opacity="0.6"/>
+  <!-- Texto centrado -->
+  <g font-family="'Space Grotesk','Inter',system-ui,sans-serif" fill="#FBFBF7" text-anchor="middle">
+    <text x="540" y="800" font-size="82" font-weight="700" letter-spacing="-1.5">InsighFlow</text>
+    <text x="540" y="856" font-size="24" font-weight="500" fill="#A8C8CF" letter-spacing="6">SOLUTIONS</text>
+    <text x="540" y="948" font-size="30" font-weight="400" fill="#D6EEF1">Datos ordenados · Procesos automatizados</text>
+    <text x="540" y="992" font-size="30" font-weight="400" fill="#D6EEF1">Métricas que importan · A medida</text>
+  </g>
+</svg>

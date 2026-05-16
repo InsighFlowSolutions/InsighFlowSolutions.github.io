@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>InsighFlow Solutions</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" type="image/svg+xml" href="/brand/favicon.svg" />
+  <link rel="alternate" hreflang="es" href="/es/" />
+  <link rel="alternate" hreflang="en" href="/en/" />
+  <link rel="alternate" hreflang="x-default" href="/es/" />
+  <meta name="description" content="InsighFlow Solutions — we organize data, automate processes, and measure what matters." />
+  <meta name="robots" content="index,follow" />
+  <script>
+    // Honor persisted preference, fall back to browser language, default to ES.
+    (function () {
+      try {
+        var saved = localStorage.getItem("if_lang");
+        if (saved === "es" || saved === "en") {
+          location.replace("/" + saved + "/");
+          return;
+        }
+      } catch (_) {}
+      var nav = (navigator.language || "es").toLowerCase();
+      location.replace(nav.startsWith("en") ? "/en/" : "/es/");
+    })();
+  </script>
+  <meta http-equiv="refresh" content="0; url=/es/" />
+</head>
+<body>
+  <p>Redirigiendo / Redirecting… <a href="/es/">Español</a> · <a href="/en/">English</a></p>
+</body>
+</html>

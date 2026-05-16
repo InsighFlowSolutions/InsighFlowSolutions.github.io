@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+    <loc>/es/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="/es/" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="/es/" />
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="/es/" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/" />
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>/es/portafolio/atlas.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="/es/portafolio/atlas.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/portfolio/atlas.html" />
+  </url>
+  <url>
+    <loc>/en/portfolio/atlas.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="/es/portafolio/atlas.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/portfolio/atlas.html" />
+  </url>
+
+  <url>
+    <loc>/es/portafolio/nimbus.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="/es/portafolio/nimbus.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/portfolio/nimbus.html" />
+  </url>
+  <url>
+    <loc>/en/portfolio/nimbus.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="/es/portafolio/nimbus.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/portfolio/nimbus.html" />
+  </url>
+
+  <url>
+    <loc>/es/portafolio/vega.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="/es/portafolio/vega.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/portfolio/vega.html" />
+  </url>
+  <url>
+    <loc>/en/portfolio/vega.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="/es/portafolio/vega.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/portfolio/vega.html" />
+  </url>
+
+  <url>
+    <loc>/es/portafolio/orion.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="/es/portafolio/orion.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/portfolio/orion.html" />
+  </url>
+  <url>
+    <loc>/en/portfolio/orion.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="/es/portafolio/orion.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/portfolio/orion.html" />
+  </url>
+
+  <url>
+    <loc>/es/legal/privacidad.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="/es/legal/privacidad.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/legal/privacy.html" />
+  </url>
+  <url>
+    <loc>/en/legal/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="/es/legal/privacidad.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/legal/privacy.html" />
+  </url>
+
+  <url>
+    <loc>/es/legal/cookies.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="/es/legal/cookies.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/legal/cookies.html" />
+  </url>
+  <url>
+    <loc>/en/legal/cookies.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="/es/legal/cookies.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/legal/cookies.html" />
+  </url>
+
+  <url>
+    <loc>/es/legal/aviso-legal.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="/es/legal/aviso-legal.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/legal/notice.html" />
+  </url>
+  <url>
+    <loc>/en/legal/notice.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="/es/legal/aviso-legal.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="/en/legal/notice.html" />
+  </url>
+
+</urlset>

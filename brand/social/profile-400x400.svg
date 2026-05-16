@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="InsighFlow Solutions — foto de perfil">
+  <title>InsighFlow Solutions profile picture</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1320"/>
+      <stop offset="100%" stop-color="#0E5E6F"/>
+    </linearGradient>
+  </defs>
+  <!-- Fondo -->
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <!-- Curva de flujo -->
+  <path d="M80 290 C 140 290, 155 175, 200 175 C 245 175, 260 290, 320 290"
+        fill="none" stroke="#FBFBF7" stroke-width="14" stroke-linecap="round" opacity="0.9"/>
+  <!-- Nodo de insight (ámbar) -->
+  <circle cx="200" cy="175" r="22" fill="#F0A04B"/>
+  <!-- Nodos extremos -->
+  <circle cx="80"  cy="290" r="10" fill="#FBFBF7" opacity="0.7"/>
+  <circle cx="320" cy="290" r="10" fill="#FBFBF7" opacity="0.7"/>
+  <!-- Wordmark -->
+  <text x="200" y="358" font-family="'Space Grotesk','Inter',system-ui,sans-serif"
+        font-size="36" font-weight="700" fill="#FBFBF7" text-anchor="middle" letter-spacing="-0.5">InsighFlow</text>
+</svg>

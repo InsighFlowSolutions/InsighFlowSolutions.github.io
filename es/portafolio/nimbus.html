@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Proyecto Nimbus (ilustrativo) · InsighFlow Solutions</title>
+  <meta name="description" content="Caso ilustrativo: limpieza de CRM y automatización de facturación para una firma de servicios profesionales." />
+  <link rel="canonical" href="/es/portafolio/nimbus.html" />
+  <link rel="alternate" hreflang="es" href="/es/portafolio/nimbus.html" />
+  <link rel="alternate" hreflang="en" href="/en/portfolio/nimbus.html" />
+  <link rel="icon" type="image/svg+xml" href="/brand/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a class="brand-link" href="/es/" aria-label="InsighFlow Solutions"><img src="/brand/logo-horizontal.svg" alt="InsighFlow Solutions" width="180" height="44" /></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menú</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Principal">
+        <ul>
+          <li><a href="/es/#servicios">Servicios</a></li>
+          <li><a href="/es/#enfoque">Enfoque</a></li>
+          <li><a href="/es/#portafolio">Portafolio</a></li>
+          <li><a href="/es/#contacto">Contacto</a></li>
+        </ul>
+        <div class="lang-switch"><a href="/es/portafolio/nimbus.html" aria-current="true" hreflang="es" data-lang="es">ES</a><a href="/en/portfolio/nimbus.html" hreflang="en" data-lang="en">EN</a></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <p style="margin: 0 0 var(--sp-4);"><a href="/es/#portafolio">← Volver al portafolio</a></p>
+      <p class="disclaimer"><strong>Caso ilustrativo:</strong> nombres y métricas son demostrativos, no representan a un cliente real. Se sustituirán por proyectos reales con autorización.</p>
+
+      <span class="eyebrow">Servicios profesionales · Caso ilustrativo</span>
+      <h1>Proyecto Nimbus — Limpieza de CRM y facturación automática</h1>
+
+      <div class="grid grid--2" style="margin-top: var(--sp-6); align-items: start;">
+        <div class="article">
+          <h2>Contexto</h2>
+          <p>Firma de servicios profesionales con ≈ 1.500 cuentas en CRM, históricos de 6 años y una facturación mensual que se montaba a partir de exportes manuales en hoja de cálculo.</p>
+
+          <h2>Restricción</h2>
+          <ul>
+            <li>El CRM era inamovible (decisión corporativa).</li>
+            <li>Numeración fiscal y formatos de factura debían respetar normativa local.</li>
+            <li>Sin tiempo del equipo para grandes migraciones; trabajo en paralelo a la operación.</li>
+          </ul>
+
+          <h2>Solución</h2>
+          <ul>
+            <li>Inventario de cuentas, contactos y proyectos. Reglas de deduplicación documentadas.</li>
+            <li>Limpieza por lotes con revisión humana en los casos ambiguos.</li>
+            <li>Catálogo de servicios y tarifas con responsables identificados.</li>
+            <li>Generación automatizada de facturas y envío con reintentos y log auditable.</li>
+          </ul>
+
+          <h2>Stack</h2>
+          <p>Scripts de limpieza en Python, base intermedia ligera, API del CRM, integración con sistema de facturación y notificaciones por correo con plantillas versionadas.</p>
+
+          <h2>Resultados (ilustrativos / estimación de referencia)</h2>
+          <ul>
+            <li>≈ 35% de cuentas reorganizadas o fusionadas tras la limpieza.</li>
+            <li>Ciclo de facturación mensual reducido de ≈ 3 días a unas horas.</li>
+            <li>Trazabilidad completa de qué se envió, a quién y cuándo.</li>
+          </ul>
+        </div>
+
+        <aside class="card" style="position: sticky; top: calc(var(--header-h) + 16px);">
+          <h3>¿Tu CRM está saturado?</h3>
+          <p>Limpiar el CRM antes de automatizar evita propagar errores. Empezar es más barato de lo que parece.</p>
+          <a class="btn btn--primary" href="/es/#contacto">Agenda un diagnóstico</a>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> InsighFlow Solutions.</span>
+        <span><a href="/es/legal/privacidad.html">Privacidad</a> · <a href="/es/legal/cookies.html">Cookies</a> · <a href="/es/legal/aviso-legal.html">Aviso legal</a></span>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

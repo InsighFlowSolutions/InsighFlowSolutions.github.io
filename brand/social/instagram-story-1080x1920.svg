@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920" role="img" aria-label="InsighFlow Solutions — story Instagram">
+  <title>InsighFlow Solutions Instagram story</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1320"/>
+      <stop offset="55%" stop-color="#0E5E6F"/>
+      <stop offset="100%" stop-color="#128293"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0A04B"/>
+      <stop offset="100%" stop-color="#D9883A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <!-- Curvas decorativas -->
+  <g opacity="0.08" stroke="#FBFBF7" stroke-width="2" fill="none">
+    <path d="M0 1600 C 270 1600, 360 1200, 540 1200 C 720 1200, 810 1500, 1080 1450"/>
+    <path d="M0 1700 C 270 1700, 360 1300, 540 1300 C 720 1300, 810 1600, 1080 1550"/>
+    <path d="M0 1500 C 270 1500, 360 1100, 540 1100 C 720 1100, 810 1400, 1080 1350"/>
+    <path d="M0 400  C 270 400,  360 200,  540 200  C 720 200,  810 350,  1080 300"/>
+    <path d="M0 500  C 270 500,  360 300,  540 300  C 720 300,  810 450,  1080 400"/>
+  </g>
+
+  <!-- BLOQUE SUPERIOR — isotipo grande -->
+  <g transform="translate(540, 680)">
+    <!-- Curva de flujo -->
+    <path d="M-260 260 C -160 260, -130 -60, 0 -60 C 130 -60, 160 240, 260 240"
+          fill="none" stroke="#FBFBF7" stroke-width="22" stroke-linecap="round" opacity="0.92"/>
+    <!-- Nodo ámbar -->
+    <circle cx="0" cy="-60" r="50" fill="url(#accent)"/>
+    <!-- Puntos extremos -->
+    <circle cx="-260" cy="260" r="22" fill="#FBFBF7" opacity="0.55"/>
+    <circle cx="260"  cy="240" r="22" fill="#FBFBF7" opacity="0.55"/>
+  </g>
+
+  <!-- BLOQUE INFERIOR — texto -->
+  <g font-family="'Space Grotesk','Inter',system-ui,sans-serif" fill="#FBFBF7" text-anchor="middle">
+    <text x="540" y="1120" font-size="100" font-weight="700" letter-spacing="-2">InsighFlow</text>
+    <text x="540" y="1184" font-size="28" font-weight="500" fill="#A8C8CF" letter-spacing="7">SOLUTIONS</text>
+
+    <!-- Separador -->
+    <line x1="340" y1="1230" x2="740" y2="1230" stroke="#FBFBF7" stroke-width="1.5" opacity="0.25"/>
+
+    <text x="540" y="1298" font-size="34" font-weight="500" fill="#D6EEF1">Ordenamos sus datos.</text>
+    <text x="540" y="1352" font-size="34" font-weight="500" fill="#D6EEF1">Automatizamos sus procesos.</text>
+    <text x="540" y="1406" font-size="34" font-weight="500" fill="#D6EEF1">Medimos lo que importa.</text>
+
+    <!-- CTA area -->
+    <rect x="290" y="1520" width="500" height="90" rx="45" fill="#F0A04B"/>
+    <text x="540" y="1575" font-size="34" font-weight="700" fill="#0B1320">insighflow.example</text>
+
+    <text x="540" y="1720" font-size="28" font-weight="400" fill="#FBFBF7" opacity="0.55">Consultoría a medida · Ciclos cortos</text>
+  </g>
+</svg>
